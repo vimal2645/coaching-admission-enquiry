@@ -1,4 +1,4 @@
-const API_BASE = "http://localhost:8000"; // change to backend URL in production
+const API_BASE = "https://coaching-admission-enquiry.onrender.com";
 
 export async function createEnquiry(formData) {
   const res = await fetch(`${API_BASE}/api/enquiry`, {
