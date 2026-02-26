@@ -2,6 +2,7 @@ fastapi
 uvicorn[standard]
 pymongo
 python-dotenv
-razorpay
 python-multipart
 pydantic
+dnspython
+email-validator
