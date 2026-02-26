@@ -1,0 +1,22 @@
+Coaching Admission Portal
+A full-stack web app for managing coaching admissions using React, FastAPI, and MongoDB.
+
+Features
+
+Students submit admission enquiries through a modern, responsive form.
+
+Every enquiry is stored in MongoDB with payment status tracking.
+
+Admins can log in, view all enquiries, and mark payments as received.
+
+Students can check their admission/payment status using Enquiry ID and phone.
+
+A PDF acknowledgement/receipt can be downloaded after form submission.
+
+Tech Stack
+
+Frontend: React (Create React App), jsPDF.
+
+Backend: FastAPI, PyMongo, Python.
+
+Database: MongoDB Atlas.

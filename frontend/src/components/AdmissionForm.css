@@ -1,0 +1,211 @@
+:root {
+  --primary: #2563eb;
+  --bg: #0f172a;
+  --card-bg: #020617;
+  --border: #1e293b;
+  --text: #e5e7eb;
+  --muted: #9ca3af;
+  --danger: #f97373;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  background: radial-gradient(circle at top, #1e293b, #020617 50%, #020617 100%);
+  color: var(--text);
+}
+
+.page-wrapper {
+  min-height: calc(100vh - 60px);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 32px 16px;
+}
+
+.form-card {
+  width: 100%;
+  max-width: 960px;
+  background: linear-gradient(145deg, #020617, #020617, #0b1120);
+  border-radius: 24px;
+  padding: 32px 24px 28px;
+  border: 1px solid var(--border);
+  box-shadow: 0 30px 80px rgba(15, 23, 42, 0.85);
+}
+
+.form-header h1 {
+  font-size: 28px;
+  margin-bottom: 4px;
+}
+
+.form-header p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.fee-banner {
+  margin-top: 20px;
+  padding: 16px 20px;
+  border-radius: 18px;
+  background: radial-gradient(circle at top left, #1d4ed8, #020617 60%);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 40px;
+  align-items: center;
+  border: 1px solid rgba(59, 130, 246, 0.6);
+}
+
+.fee-label {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #bfdbfe;
+}
+
+.fee-banner h2 {
+  font-size: 28px;
+  margin: 4px 0;
+}
+
+.fee-note {
+  margin: 0;
+  font-size: 13px;
+  color: #e5e7eb;
+}
+
+.highlights {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 13px;
+  color: #e5e7eb;
+}
+
+.highlights li::before {
+  content: "• ";
+  color: #a5b4fc;
+}
+
+.admission-form {
+  margin-top: 24px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px 24px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+}
+
+.field label {
+  font-size: 13px;
+  margin-bottom: 4px;
+  color: #cbd5f5;
+}
+
+.field input,
+.field select {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #1f2937;
+  background: #020617;
+  color: var(--text);
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease,
+    transform 0.05s ease;
+}
+
+.field input:focus,
+.field select:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 1px rgba(37, 99, 235, 0.5);
+  transform: translateY(-1px);
+}
+
+.hint-text {
+  font-size: 11px;
+  margin-top: 4px;
+  color: var(--muted);
+}
+
+.error-text {
+  font-size: 11px;
+  margin-top: 4px;
+  color: var(--danger);
+}
+
+.consent-box {
+  margin-top: 18px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px dashed rgba(148, 163, 184, 0.7);
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 12px;
+  color: #e5e7eb;
+}
+
+.consent-box input {
+  margin-top: 3px;
+}
+
+.submit-btn {
+  margin-top: 18px;
+  width: 100%;
+  padding: 12px;
+  border-radius: 999px;
+  border: none;
+  background: linear-gradient(135deg, #2563eb, #4f46e5);
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 15px 30px rgba(37, 99, 235, 0.5);
+  transition: transform 0.08s ease, box-shadow 0.08s ease,
+    filter 0.08s ease;
+}
+
+.submit-btn:hover {
+  filter: brightness(1.05);
+  box-shadow: 0 20px 40px rgba(37, 99, 235, 0.6);
+  transform: translateY(-1px);
+}
+
+.submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.secure-text {
+  margin-top: 6px;
+  font-size: 11px;
+  text-align: center;
+  color: var(--muted);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .form-card {
+    padding: 24px 16px 20px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .fee-banner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
